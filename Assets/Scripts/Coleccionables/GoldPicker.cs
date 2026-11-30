@@ -24,6 +24,7 @@ public class GoldPicker : MonoBehaviour
 
         // Busca en la escena un componente de tipo ScoreBoardManager
         ScoreBoardManager scoreBoardManager = FindAnyObjectByType<ScoreBoardManager>();
+        
         if (scoreBoardManager != null)
         {
             scoreBoardManager.IncreaseScore(coinValue); // Incrementa la puntuación en el marcador según el valor de la moneda

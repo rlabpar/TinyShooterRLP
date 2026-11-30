@@ -119,6 +119,10 @@ MonoBehaviour:
     instantiationMode: 1
   - dependency: {fileID: 7552740138688356836, guid: d4404d7323f0a364381c7f25c76ce77a, type: 3}
     instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: ac0b4be59af17c544a2bb02e2904d706, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2100000, guid: d0fe5034e22199142854cb61911a90d1, type: 2}
+    instantiationMode: 0
   - dependency: {fileID: 3437853731944490615, guid: 9d97d33bf1525d849ad24a29c0f4db64, type: 3}
     instantiationMode: 1
   - dependency: {fileID: 4294207298191656529, guid: ddf9399485b414e4aa5ce9b4829b4a7c, type: 3}
@@ -193,6 +197,8 @@ MonoBehaviour:
     instantiationMode: 1
   - dependency: {fileID: 8820842279983894110, guid: a534e0a7fc4612747ad54db13b2d41a4, type: 3}
     instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: 8a30e1c914b922d45b7450872d10778c, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 1718498032842295769, guid: 3d50c7371b5f08842b69f92fb1ecb23b, type: 3}
     instantiationMode: 1
   - dependency: {fileID: 2398708601273219909, guid: 5744955384c5add479eda026bfb9a507, type: 3}
@@ -209,6 +215,8 @@ MonoBehaviour:
     instantiationMode: 1
   - dependency: {fileID: 8629642135234855333, guid: 006094ecfcca6584ca3112e6f23ad7d8, type: 3}
     instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: 175e6d8ec978aa64f9e12428e9c18d12, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 2909683274081316611, guid: 8a6bcd6fe039dcb4c913b616b9961dba, type: 3}
     instantiationMode: 1
   - dependency: {fileID: 4135190371383912877, guid: 7336f5ac88a09014abc96e35618cd7d3, type: 3}
@@ -269,6 +277,8 @@ MonoBehaviour:
     instantiationMode: 1
   - dependency: {fileID: 65954377921104973, guid: 03da79ca30cb4604e80b39423f5b307a, type: 3}
     instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: b1d81500e8849d945a1dede0882e8000, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 2569080246538504067, guid: d04d34ad9dfb4084484b68f8494106e5, type: 3}
     instantiationMode: 1
   - dependency: {fileID: 7452051132444117106, guid: 3d24ea2843fd45e408c7c7325dd25288, type: 3}

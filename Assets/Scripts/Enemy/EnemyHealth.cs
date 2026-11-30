@@ -3,9 +3,8 @@ using UnityEngine.UI;
 
 public class EnemyHealth : MonoBehaviour
 {
-    [SerializeField] private int maxHealth = 2;
-    [SerializeField] private Slider healthBar;
-    [SerializeField] private ParticleSystem enemyExplosionVFX;
+    [SerializeField] private int maxHealth = 2; // Maximo de vidas
+    [SerializeField] private Slider healthBar; // Slider Health Bar Enemy
 
     private int currentHealth;
 
@@ -49,15 +48,10 @@ public class EnemyHealth : MonoBehaviour
         if (PortalSpawner.Instance != null)
         {
             PortalSpawner.Instance.RegisterEnemyDefeated(); // Notifica a PortalSpawner que se ha derrotado a un enemigo
-        }else
+        }
+        else
         {
             Debug.LogWarning("No hay ningún PortalSpawner en la escena.");
-        }
-
-        if (enemyExplosionVFX != null)
-        {
-            // Instancia el sistema de partículas en la posición del enemigo sin rotación adicional
-            Instantiate(enemyExplosionVFX, transform.position, Quaternion.identity);
         }
 
         // Destruye el GameObject de este enemigo para eliminarlo de la escena

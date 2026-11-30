@@ -170,6 +170,7 @@ public class PortalSpawner : MonoBehaviour
     public void LoadNextLevel()
     {
         Time.timeScale = 1f; // Asegura que el tiempo vuelva a correr
+        
         if (!string.IsNullOrEmpty(_nextLevelSceneName))
         {
             SceneManager.LoadScene(_nextLevelSceneName); // Carga siguiente escena

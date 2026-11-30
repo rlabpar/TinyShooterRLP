@@ -1,13 +1,13 @@
-using System.Collections.Generic; // Importa el espacio de nombres necesario para usar listas (List<T>)
-using UnityEngine; // Importa las clases principales de Unity como MonoBehaviour, GameObject y Mathf
-using UnityEngine.SceneManagement; // Importa la gestión de escenas para poder recargar el nivel al morir
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class PlayerHealth : MonoBehaviour // Define la clase PlayerHealth heredando de MonoBehaviour
+public class PlayerHealth : MonoBehaviour
 {
-    [Header("Corazones (UI)")] // Agrupa y pone un título en el Inspector para los elementos de UI de corazones
-    [SerializeField] private List<GameObject> hearts = new List<GameObject>(); // Lista de objetos de corazón en la UI, ordenada de izquierda a derecha
+    [Header("Corazones (UI)")] // Título en el Inspector para los corazones
+    [SerializeField] private List<GameObject> hearts = new List<GameObject>(); // Lista de objetos de corazón en la UI
 
-    [Header("Caída al vacío")] // Agrupa y pone un título en el Inspector para la configuración de caída
+    [Header("Caída al vacío")] // Título en el Inspector para la configuración de caída
     [SerializeField] private float fallThresholdY = -10f; // Límite en el eje Y; si el jugador cae por debajo, muere
 
     private int maxHealth; // Guarda la vida máxima (se calcula según la cantidad de corazones asignados)
@@ -25,11 +25,11 @@ public class PlayerHealth : MonoBehaviour // Define la clase PlayerHealth hereda
     {
         if (!isDead && transform.position.y < fallThresholdY) // Comprueba si el jugador está vivo y ha caído por debajo del umbral Y
         {
-            Die(); // Ejecuta la lógica de muerte por caída
+            Die(); // Muerte por caída
         }
     }
 
-    public void TakeDamage(int damage = 1) // Resta puntos de vida (por defecto 1 corazón) al jugador
+    public void TakeDamage(int damage = 1) // Resta puntos de vida (1 corazón) al jugador
     {
         if (isDead) return; // Si ya está muerto, no procesa más daño
 
