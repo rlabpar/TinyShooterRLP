@@ -9,11 +9,6 @@ public class PlatformRevealPortal : MonoBehaviour
         TriggerPortal(other); // Llama al método común pasando el Collider del otro objeto
     }
 
-    private void OnCollisionEnter(Collision collision)
-    {
-        TriggerPortal(collision.collider); // Llama al método común pasando el Collider involucrado en la colisión
-    }
-
     private void TriggerPortal(Collider other)
     {
         if (_triggered || other == null) return;

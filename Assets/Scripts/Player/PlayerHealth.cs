@@ -50,7 +50,7 @@ public class PlayerHealth : MonoBehaviour
             if (hearts[i] != null) // Verifica que el elemento de la lista no esté vacío (null)
             {
                 hearts[i].SetActive(i < currentHealth); // Activa el corazón si su índice es menor que currentHealth, o lo oculta si no
-            }
+            }   
         }
     }
 
